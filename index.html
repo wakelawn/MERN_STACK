@@ -3,154 +3,247 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Service Booking Web App</title>
+    <title>Laundry Wala</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav class="nav-bar">
-      <div id="logo">Logo</div>
-
-      <ul id="list">
-        <li><a href="#home" class="nav-link" data-section="home">Home</a></li>
-        <li>
-          <a href="#services" class="nav-link" data-section="services">Services</a>
-        </li>
-        <li>Contact Us</li>
-        <li>About Us</li>
-      </ul>
-
-      <div class="btn">
-        <span id="username">Guest</span>
-        <button
-          class="btn-inner"
-          id="logout-btn"
-          type="button"
-          title="Logout"
-          aria-label="Logout"
-        >
-          [-&gt;
-        </button>
-      </div>
-    </nav>
-
-    <main id="home">
-      <section class="left" aria-label="Cart and booking">
-        <div class="added-items">
-          <h2>Added Items</h2>
-
-          <div>
-            <div class="header-left">
-              <span class="col-sno">S.No</span>
-              <span class="col-name">Service Name</span>
-              <span class="col-price">Price</span>
-              <span class="col-action">Action</span>
-            </div>
-
-            <div class="cart-body" id="cart-body">
-              <!-- cart rows injected by js -->
-            </div>
-
-            <div class="footer-left">
-              <span class="footer-label">Total Amount</span>
-              <span class="footer-price" id="total-price">&#8377; 0</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="book-now-form">
-          <h2>Book Now</h2>
-
-          <form class="book-form" id="book-form" novalidate>
-            <div class="form-group">
-              <label for="f-name">Full Name</label>
-              <input
-                type="text"
-                id="f-name"
-                name="fullName"
-                placeholder="John Doe"
-                autocomplete="name"
-              />
-              <span class="field-error" id="err-name"></span>
-            </div>
-
-            <div class="two-col-row">
-              <div class="form-group">
-                <label for="email">Email ID</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="mails@gmail.com"
-                  autocomplete="email"
-                />
-                <span class="field-error" id="err-email"></span>
-              </div>
-
-              <div class="form-group">
-                <label for="phone">Phone Number</label>
-                <input
-                  type="tel"
-                  id="phone"
-                  name="phone"
-                  placeholder="98765 43210"
-                  autocomplete="tel"
-                />
-                <span class="field-error" id="err-phone"></span>
-              </div>
-            </div>
-
-            <span class="field-error" id="err-cart"></span>
-
-            <button class="btn-book" type="submit">Book now</button>
-
-            <p class="booking-success" id="booking-success" hidden>
-              <span class="success-icon">&#9432;</span>
-              <span>Your booking is confirmed</span>
-            </p>
-          </form>
-        </div>
-      </section>
-
-      <section class="right" id="services" aria-label="Browse services">
-        <h2>Browse Our Services</h2>
+    <header id="home">
+      <div class="logo">Logo</div>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <button class="username" type="button">Username</button>
+    </header>
+    <main>
+      <div class="left">
+        <h1>
+          Revitalize Your<br />Clothes with Expert<br /><span
+            >Laundry Services!</span
+          >
+        </h1>
         <p>
-          Click on the add to cart button to add the services to your cart or
-          press skip
+          From premium dry cleaning to swift wash and fold, we deliver care and
+          convenience. Schedule a pickup and rediscover the freshness of your
+          clothes today!
         </p>
-
-        <div class="services" id="service-view">
-          <img id="service-image" src="assests/stain.jpg" alt="Service illustration" />
-          <div class="priceWithService">
-            <span id="service-name">Stain Removal</span>
-            <span id="service-price">&#8377; 500</span>
-          </div>
-        </div>
-
-        <div class="all-reviewed" id="all-reviewed" hidden>
-          <div class="empty-title">All services reviewed</div>
-          <div class="empty-subtitle">
-            You have gone through every service we offer.
-          </div>
-          <button class="btn-book browse-again" id="browse-again" type="button">
-            Browse Services Again
-          </button>
-        </div>
-
-        <div class="buttons-sna" id="service-buttons">
-          <button class="skip" id="skip-btn" type="button">
-            Skip Item <span>&#8860;</span>
-          </button>
-          <button class="add" id="add-btn" type="button">
-            Add Item <span>&#8853;</span>
-          </button>
-        </div>
-
-        <div class="error-line">
-          &#9432;<span> Add the items to the cart and book now</span>
-        </div>
-      </section>
+        <a class="book" href="#services">Book a Service Today</a>
+      </div>
+      <div class="photo">
+        <img
+          class="image"
+          src="assests/washing.jpg"
+          alt="Laundry washing machine"
+        />
+      </div>
     </main>
-
+    <section class="achievements" id="about">
+      <h2>Our Achievements</h2>
+      <div>
+        <strong>15+</strong>
+        <p>Laundry Services</p>
+      </div>
+      <div>
+        <strong>240+</strong>
+        <p>Happy Customers</p>
+      </div>
+      <div>
+        <strong>2+ Yrs</strong>
+        <p>Experience</p>
+      </div>
+    </section>
+    <section class="services" id="services">
+      <div class="service-box">
+        <h2>Our Services</h2>
+        <p class="text">
+          Click On The Add To Cart Button To Add The Services To Your Cart
+        </p>
+        <div class="items">
+          <div class="item" data-name="Dry Cleaning" data-price="200">
+            <p>👚 Dry Cleaning <span>· ₹200.00</span></p>
+            <button type="button">Add Items ⊕</button>
+          </div>
+          <div class="item" data-name="Wash &amp; Fold" data-price="100">
+            <p>🧺 Wash &amp; Fold <span>· ₹100.00</span></p>
+            <button type="button">Add Items ⊕</button>
+          </div>
+          <div class="item" data-name="Ironing" data-price="30">
+            <p>🧼 Ironing <span>· ₹30.00</span></p>
+            <button type="button">Add Items ⊕</button>
+          </div>
+          <div class="item" data-name="Stain Removal" data-price="500">
+            <p>🌺 Stain Removal <span>· ₹500.00</span></p>
+            <button type="button">Add Items ⊕</button>
+          </div>
+          <div
+            class="item"
+            data-name="Leather &amp; Suede Cleaning"
+            data-price="999"
+          >
+            <p>🧥 Leather &amp; Suede Cleaning <span>· ₹999.00</span></p>
+            <button type="button">Add Items ⊕</button>
+          </div>
+          <div
+            class="item"
+            data-name="Wedding Dress Cleaning"
+            data-price="2800"
+          >
+            <p>👗 Wedding Dress Cleaning <span>· ₹2800.00</span></p>
+            <button type="button">Add Items ⊕</button>
+          </div>
+        </div>
+        <p class="note">ⓘ Add the items to the cart and book now</p>
+      </div>
+      <div class="right">
+        <div class="cart">
+          <h3>Added Items</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>S.No</th>
+                <th>Service Name</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody id="cart-items">
+              <tr>
+                <td colspan="3">No added items</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="total">
+            <strong>Total Amount</strong><strong id="total">₹0.00</strong>
+          </div>
+        </div>
+        <form class="booking" id="contact">
+          <h3>Book Now</h3>
+          <label for="name">Full Name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="John Doe"
+            required
+          />
+          <div class="details">
+            <div>
+              <label for="email">Email ID</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="mail@gmail.com"
+                required
+              />
+            </div>
+            <div>
+              <label for="phone">Phone Number</label
+              ><input
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="0000000000"
+                required
+              />
+            </div>
+          </div>
+          <button type="submit">Book Now</button>
+          <p id="message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section class="quality">
+      <div>
+        <span aria-hidden="true">🧺</span>
+        <h3>Premium Services</h3>
+        <p>
+          Give your wardrobe the care it deserves with careful cleaning and a
+          fresh finish.
+        </p>
+      </div>
+      <div>
+        <span aria-hidden="true">🎧</span>
+        <h3>Quick Support</h3>
+        <p>
+          Get friendly help with your laundry questions and bookings whenever
+          you need it.
+        </p>
+      </div>
+      <div>
+        <span aria-hidden="true">🚚</span>
+        <h3>Timely Delivery</h3>
+        <p>
+          Enjoy fresh, clean clothes delivered on time to fit your everyday
+          schedule.
+        </p>
+      </div>
+      <div>
+        <span aria-hidden="true">💰</span>
+        <h3>Affordable Prices</h3>
+        <p>
+          Enjoy quality laundry care at fair prices that are easy on your
+          budget.
+        </p>
+      </div>
+    </section>
+    <section class="newsletter">
+      <h2>Subscribe to our<br />newsletter.</h2>
+      <form id="newsletter-form">
+        <div class="inputs">
+          <input
+            name="fullName"
+            type="text"
+            placeholder="Full name"
+            aria-label="Full name"
+            required
+          />
+          <input
+            name="email"
+            type="email"
+            placeholder="Email"
+            aria-label="Email"
+            required
+          />
+        </div>
+        <button type="submit">Subscribe</button>
+        <p id="newsletter-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <footer>
+      <div class="about" id="about-us">
+        <a class="logo" href="#home">Logo</a>
+        <h3>About us</h3>
+        <p>
+          We make laundry simple with careful cleaning, helpful support, and
+          timely delivery.
+        </p>
+      </div>
+      <div>
+        <h3>Important Links</h3>
+        <a href="#about-us">About us</a>
+        <a href="#contact">Contact us</a>
+        <a href="#services">Our services</a>
+        <a href="#home">Back to top</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="#contact">Get in touch</a>
+        <a href="#services">Book a service</a>
+      </div>
+      <div>
+        <h3>Follow Us</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/" aria-label="Instagram">◎</a>
+          <a href="https://www.facebook.com/" aria-label="Facebook">ⓕ</a>
+          <a href="https://www.x.com/" aria-label="X">𝕏</a>
+          <a href="https://www.youtube.com/" aria-label="YouTube">▷</a>
+        </div>
+      </div>
+    </footer>
+    //EmailJS library so confirmation mails can be tested
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

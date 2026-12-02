@@ -2,6 +2,7 @@ Files:
 
 index.html — The main HTML file
 style.css - The main CSS file
+script.js - cart, booking and newsletter js
 README.md — This file
 assets: images
 
@@ -64,16 +65,24 @@ Use map and filter option to build a page where one can search students by name 
 How to Run:
 1 Open the folder in VS Code
 2 Open "index.html" in a browser, or use Live Server if you have it installed
-3 Type a student name in the search box to see the list filter in real time
+3 Add services to the cart and check the total
+4 Fill name, email and phone to book the service
+5 For confirmation email add the EmailJS public key, service id and template id in script.js
 
 Task 17 - JavaScript CallBack hellls and Promises
 Use promises to make a division function
 
-Task 18 - D.O.M Manipulation 
+Task 18 - D.O.M Manipulation
 Using dom attributes to manipulate the HTML content directly via js in a static manner or dynamic manner
 
 Task 19 - Javascript DOM project
 Project: Service Booking Web App
 Built with: HTML (semantic sections), CSS (flex, box model, animations, media queries), JS (arrays, DOM, map/filter)
 Features: Nav bar, service grid, cart display, add/book functionality
-As per statement: User can browse services, add to cart, and book them.
+
+Task 20 - Javascript mini Project
+Used flexbox for the layout. Added navbar, hero image and achievements, booking button scrolls to the services section, Users can add and remove services from the cart.
+
+Total price updates automatically. Added a booking form with name, email and phone.
+
+EmailJS needs account details to send confirmation emails. Added service qualities, newsletter form and footer.Newsletter details save in the browser.
