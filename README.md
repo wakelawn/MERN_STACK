@@ -3,6 +3,7 @@ Files:
 index.html — The main HTML file
 style.css - The main CSS file
 README.md — This file
+assets: images
 
 weakness:
 
